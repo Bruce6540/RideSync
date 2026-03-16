@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TripPlanner</string>
+    <string name="link_seeall"><a href="">See more</a></string>
+    <string name="link_EXPLORE">See info</string>
+    <string name="googleapp_key" translatable="false">AIzaSyBMJTv_16dLhJck6B134mycjI_c4EN-W6Y</string>
+    <string name="send">Send</string>
+
+    <string name="title_activity_templates">Templates</string>
+</resources>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.prop.tripplanner2">
+
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+
+
+    <permission android:name="com.example.locationservices.permission.MAPS_RECEIVE" android:protectionLevel="signature"/>
+
+    <uses-permission android:name="com.example.locationservices.permission.MAPS_RECEIVE"/>
+
+    <uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS"/>
+
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+
+    <!-- Required OpenGL ES 2.0. for Maps V2 -->
+
+
+    <uses-feature android:required="true" android:glEsVersion="0x00020000"/>
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/riderlogo"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TripPlanner2" >
+
+    -<activity android:name=".HomePage" android:label="@string/app_name"
+    android:exported="true"
+        tools:ignore="Instantiatable">
+
+
+    -<intent-filter>
+
+    <action android:name="android.intent.action.MAIN"/>
+
+    <category android:name="android.intent.category.LAUNCHER"/>
+
+</intent-filter>
+
+</activity>
+        <activity android:name=".AddMember"> </activity>
+
+        <activity android:name=".AdminActivity"> </activity>
+
+        <activity android:name=".AdminLoginActivity"> </activity>
+
+        <activity android:name=".Direction_A"> </activity>
+
+        <activity android:name=".Direction_A1"> </activity>
+
+        <activity android:name=".LoginActivity"> </activity>
+
+        <activity android:name=".MainActivity"> </activity>
+
+        <activity android:name=".Message"> </activity>
+
+        <activity android:name=".RegisterActivity"> </activity>
+
+        <activity android:name=".Templates"> </activity>
+
+        <activity android:name=".UserActivity"> </activity>
+
+        <meta-data android:name="com.google.android.maps.v2.API_KEY" android:value="AIzaSyBMJTv_16dLhJck6B134mycjI_c4EN-W6Y"/>
+
+
+
+
+    </application>
+
+</manifest>

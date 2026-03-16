@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="card_background">#ffffff</color>
+    <color name="card_shadow">#10000000</color>
+    <color name="lite_blue">#ff359ff2</color>
+    <color name="window_background">#00000000</color>
+
+    <color name="colorPrimary">#00A66C</color>
+    <color name="colorPrimaryDark">#00A66C</color>
+    <color name="colorAccent">#59C36A</color>
+    <color name="color_icon">#FFDA2D</color>
+    <color name="colorWhite">#ffffff </color>
+    <color name="colorBlack">#000000</color>
+    <color name="colorEditTextBG">#dddddd</color>
+    <color name="colorDeal">#aaaaaa</color>
+    <color name="colorRed">#EF3801</color>
+
+
+    <color name="light_gray">#646060</color>
+    <color name="transparent">#00000000</color>
+    <color name="grey_80">#37474F</color>
+    <color name="overlay_light_30">#4DFFFFFF</color>
+</resources>
